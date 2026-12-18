@@ -1,1 +1,14 @@
-WIP
+## Notes
+I dont like silly tavern or koboldAI lite. Silly tavern is like trying to drive a car with wires instead of a steering wheel, and koboldAI lite is like banging rocks together. I was messing about, trying to make open characters better, in some ways I have succeeded, in others, not so much. This is a WIP, but go ahead and mess with it if you want.
+
+## Notable features of this fork
+* Designed to work with koboldcpp instead of paid openAI subscription
+* Group chats (Easily select which character can auto reply)
+* Personas (User character, easily switchable)
+
+## Requirements
+This doesnt work on its own, in order to run it in a browser you need a http server.
+Here is a tiny http server for windows:  https://github.com/faustinoaq/sswws
+
+## User interface
+![UI](Source/UIShowcase.webp)

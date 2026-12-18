@@ -1,0 +1,32 @@
+:root, :root.light {
+  --background: #e8e8e8;
+  --sidebar-bg: #dfdfdf; /* slightly darker than the page */
+  --button-bg: #c8c8c8;
+  --button-bg-hover: #b4b4b4;
+  --text-color: black;
+  --textarea-bg: #f1f1f1;
+  --selected-thread-bg: #cbcbcb; /* a bit darker than lightgray so it still stands out on the sidebar */
+  --border-color: #c8c8c8;
+  --border-radius: 3px;
+  --avatar-bg: lightgrey;
+  --notification-bg-color: #005ac2;
+  --button-border-color: #b4b4b4;
+  --button-font-size: 0.825rem;
+}
+
+
+/* Detect browser dark mode and change variables */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #151515;
+    --sidebar-bg: #1d1d1d; /* slightly lighter than the page */
+    --button-bg: #333;
+    --button-bg-hover: #444;
+    --text-color: white;
+    --textarea-bg: #333;
+    --selected-thread-bg: #444;
+    --border-color: #333;
+    --avatar-bg: #333;
+    --button-border-color: #515151;
+  }
+}

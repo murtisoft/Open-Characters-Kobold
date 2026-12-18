@@ -1,0 +1,122 @@
+#customCodeIframeHorizontalResizeBar {
+  width:5px;
+  background:var(--button-bg);
+  cursor:ew-resize;
+}
+#customCodeIframeHorizontalResizeBar:hover {
+  background:var(--button-bg-hover);
+}
+
+#userMessagesSentHistoryCtn {
+  margin-bottom:0.25rem;
+  position:relative;
+}
+#userMessagesSentHistoryCtn:empty {
+  display: none;
+}
+#userMessagesSentHistoryCtn .historyItem {
+  cursor: pointer;
+  padding: 0.25rem;
+  font-size: 85%;
+  overflow: hidden;
+  white-space: pre;
+  display: flex;
+}
+#userMessagesSentHistoryCtn .historyItem .text {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  margin-left: 0.25rem;
+}
+#userMessagesSentHistoryCtn .historyItem .deleteButton {
+  margin-left: auto;
+}
+#userMessagesSentHistoryCtn .historyItem:hover {
+  background: var(--background);
+}
+#userMessagesSentHistoryCtn .historyItem .pinButton,
+#userMessagesSentHistoryCtn .historyItem .deleteButton {
+  opacity: 0.5;
+}
+#userMessagesSentHistoryCtn .historyItem[data-is-pinned="true"] .pinButton {
+  opacity: 1;
+}
+body:not(.isMobile) #userMessagesSentHistoryCtn .historyItem .pinButton:hover,
+body:not(.isMobile) #userMessagesSentHistoryCtn .historyItem .deleteButton:hover {
+  opacity: 1;
+}
+
+#shortcutButtonsCtn {
+  margin-bottom:0.25rem;
+  position:relative;
+  overflow-y: auto;
+}
+#shortcutButtonsCtn:empty {
+  display:none;
+}
+
+#shortcutButtonsCtn button:not(:first-child) {
+  margin-left:0.25rem;
+}
+
+.participantBar {
+  display:flex;
+  flex-wrap:nowrap;
+  align-items:center;
+  gap:50px;
+  width:max-content;
+}
+.participantGroup {
+  display:flex;
+  flex-wrap:nowrap;
+  align-items:center;
+}
+#shortcutButtonsCtn .participantButton {
+  display:inline-flex;
+  align-items:center;
+  white-space:nowrap;
+}
+#shortcutButtonsCtn .participantButton .participantMarker {
+  margin-left:0.4rem;
+  font-size:0.8rem;
+  cursor:pointer;
+}
+
+/* typing indicator from https://codepen.io/arthak/pen/rmqvgo */
+.tiblock { align-items: center; display: flex; height: 17px; }
+.ticontainer{ display: inline-block; }
+.ticontainer .tidot { background-color: #90949c;  }
+.tidot { animation: mercuryTypingAnimation 1.5s infinite ease-in-out; border-radius: 2px; display: inline-block; height: 4px; margin-right: 2px; width: 4px; }
+@keyframes mercuryTypingAnimation{ 0%{ -webkit-transform:translateY(0px); transform:translateY(0px); } 28% { transform:translateY(-5px); } 44%{ transform:translateY(0px); } } .tidot:nth-child(1){ animation-delay:200ms; } .tidot:nth-child(2){ animation-delay:300ms; } .tidot:nth-child(3){ animation-delay:400ms; }
+
+/* Status overlay: floats over the bottom of the chatlog, just above the shortcut bar, and takes no layout space.
+   It has no background and ignores the mouse (only its buttons catch clicks), so scrolling and reading older text are unaffected.
+   The chatlog gets blank space at its very end so the last message is never under the overlay. */
+#statusArea button { pointer-events: auto; }
+#statusNotifier button {
+  margin-top: 0 !important; /* reply.js sets an inline margin-top for the old overlay position */
+}
+#messageFeed { padding-bottom: 4.25rem; }
+
+/* small avatar on participant buttons (shortcut bar and edit shortcuts dialog) */
+.participantAvatar {
+  display:inline-block;
+  flex-shrink:0;
+  width:1.2rem;
+  height:1.2rem;
+  margin-right:0.4rem;
+  vertical-align:middle;
+  border-radius:var(--border-radius);
+  background-size:cover;
+  background-position:center;
+  opacity:0.5;
+  cursor:pointer;
+}
+.participantAvatar:hover {
+  opacity:1;
+}
+.participantAvatarInitials {
+  display:inline-flex !important;
+  align-items:center;
+  justify-content:center;
+  font-size:0.55rem !important;
+}

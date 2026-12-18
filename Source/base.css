@@ -1,0 +1,62 @@
+body, html {
+  margin:0;
+  background: var(--background);
+  color: var(--text-color);
+  font-family: sans-serif;
+}
+body * {
+  box-sizing:border-box;
+  color: inherit;
+  font-family: inherit;
+}
+body a {
+  color: blue;
+}
+
+.messageText pre[data-markdown-codeblock] {
+  font-family: monospace;
+  background: rgb(35 35 35);
+  padding: 0.5rem;
+  color: rgb(232, 232, 232);
+  border-radius: var(--border-radius);
+  overflow-x: auto;
+}
+.messageText p code {
+  font-family: monospace;
+  background: rgb(35 35 35);
+  padding: 0.125rem;
+  color: rgb(232, 232, 232);
+  border-radius: var(--border-radius);
+}
+.messageText table {
+  border-collapse: collapse;
+}
+.messageText table, .messageText th, .messageText td {
+  border: 1px solid var(--border-color);
+}
+
+button {
+  background: var(--button-bg);
+  border-radius: var(--border-radius);
+  cursor:pointer;
+  padding: 0.125rem;
+  border: 1px solid var(--button-border-color);
+  font-size: var(--button-font-size);
+}
+button:hover {
+  background: var(--button-bg-hover);
+}
+button:disabled {
+  cursor: not-allowed;
+}
+textarea {
+  background: var(--textarea-bg);
+  border: 1px solid var(--button-border-color);
+  border-radius: var(--border-radius);
+}
+
+input[type="text"], select {
+  background: var(--textarea-bg);
+  border: 1px solid var(--button-border-color);
+  border-radius: var(--border-radius);
+}

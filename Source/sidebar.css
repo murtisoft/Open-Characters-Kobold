@@ -1,0 +1,170 @@
+#appOptions .appOptionButton {
+  width:100%;
+  cursor:pointer;
+  margin-top:0.5rem;
+  min-height: 2rem;
+}
+#chatThreads {
+  flex-grow:1;
+  overflow-y:auto;
+  margin-top:0.5rem;
+  -webkit-mask-image: linear-gradient(to bottom, black calc(100% - 30px), #ffffff00 100%);
+  mask-image: linear-gradient(to bottom, black calc(100% - 30px), #ffffff00 100%);
+  padding-bottom:2rem;
+}
+#chatThreads .thread, #chatThreads .threadFolder {
+  border-radius: var(--border-radius);
+  display:flex;
+  padding:0.5rem;
+  cursor:pointer;
+  border: 1px solid var(--border-color);
+  position: relative;
+  user-select:none;
+}
+#chatThreads .thread, #chatThreads .threadFolder {
+  margin-top: 0.5rem;
+}
+#chatThreads .thread:first-child, #chatThreads .threadFolder:first-child {
+  margin-top: 0;
+}
+
+#chatThreads .threadFolder {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#chatThreads .thread .favStar, #chatThreads .thread .changeFolderPath {
+  position: absolute;
+  font-size: 80%;
+  opacity: 0.5;
+  display: none;
+  text-shadow: 0px 1px 2px #515151;
+}
+#chatThreads .thread .favStar {
+  top: 0.0625rem;
+  left: 0.0625rem;
+}
+#chatThreads .thread .changeFolderPath {
+  bottom: 0.0625rem;
+  left: 0.0625rem;
+}
+body:not(.isMobile) #chatThreads .thread .favStar:hover {
+  opacity: 1;
+}
+#chatThreads .thread .changeFolderPath:hover {
+  opacity: 1;
+}
+#chatThreads .thread:hover .favStar, #chatThreads .thread:hover .changeFolderPath {
+  display: inline;
+}
+/* can't hover on mobile, so display button on selected thread: */
+body.isMobile #chatThreads .thread.selected .favStar, body.isMobile #chatThreads .thread.selected .changeFolderPath {
+  display: inline;
+}
+#chatThreads .thread .favStar[data-is-fav="true"] {
+  opacity: 1;
+  display: inline;
+}
+
+#chatThreads .thread:not(:first-child) {
+  margin-top: 0.5rem;
+}
+#chatThreads .thread .button {
+  opacity:0.5;
+}
+#chatThreads .thread .button:hover {
+  opacity:1;
+}
+#chatThreads .thread.selected {
+  background-color: var(--selected-thread-bg);
+}
+#chatThreads .thread .info {
+  max-width: 100%;
+}
+#chatThreads .thread .nameWrapper {
+  overflow: hidden;
+  white-space: nowrap;
+  max-width: 150px;
+  display: flex;
+}
+#chatThreads .thread .name {
+  /* truncate long thread names */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex-grow: 1;
+}
+#chatThreads .thread .avatar, #characterSelection  .character .avatar {
+  width:50px;
+  height:50px;
+  border-radius: var(--border-radius);
+  min-width:50px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: var(--avatar-bg);
+}
+#messageFeed .message .avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--border-radius);
+  min-width: 50px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: var(--avatar-bg);
+}
+#chatThreads .characterEditButton {
+  font-size: 0.65rem;
+  opacity: 0.5;
+}
+#chatThreads .characterEditButton:hover {
+  opacity: 1;
+}
+
+/* hide threads scrollbar */
+#chatThreads {
+  -ms-overflow-style: none;  /* Internet Explorer 10+ */
+  scrollbar-width: none;  /* Firefox */
+}
+#chatThreads::-webkit-scrollbar { 
+  display: none;  /* Safari and Chrome */
+}
+
+/* hide message feed scrollbar */
+/* #messageFeed {
+  -ms-overflow-style: none; 
+  scrollbar-width: none; 
+}
+#messageFeed::-webkit-scrollbar { 
+  display: none;  
+} */
+
+/* custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--button-bg);
+  border-radius: 10px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--button-bg-hover);
+}
+
+/* The sidebar is always visible on desktop, so its hide/show buttons are only needed on mobile. */
+body:not(.isMobile) #closeLeftColumnButton,
+body:not(.isMobile) .openLeftColumnButton {
+  display: none !important;
+}
+
+#leftColumn {
+  background: var(--sidebar-bg);
+}

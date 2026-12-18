@@ -1,0 +1,42 @@
+#characterFoldersList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 280px);
+  grid-gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+#characterFoldersList .characterFolder {
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  width: 100%;
+  padding:0.5rem;
+  cursor:pointer;
+  user-select:none;
+}
+
+#characterSelection .character {
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  width: 100%;
+}
+#characterSelection .character .info .buttons {
+  margin-top: 0.25rem;
+}
+#characterSelection .character .info .buttons button {
+  font-size: 0.7rem;
+  margin-left: 0.25rem;
+}
+#characterList, #personaList, #starterCharacterList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 280px);
+  grid-gap: 0.5rem;
+  justify-content: center;
+}
+#characterFoldersList .characterFolder {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#characterSelection .character {
+  user-select:none;
+}
