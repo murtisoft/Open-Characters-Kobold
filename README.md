@@ -7,8 +7,8 @@ I dont like silly tavern or koboldAI lite. Silly tavern is like trying to drive 
 * Personas (User character, easily switchable)
 
 ## Requirements
-This doesnt work on its own, in order to run it in a browser you need a http server.
-Here is a tiny http server for windows:  https://github.com/faustinoaq/sswws
+* This doesnt work on its own, in order to run it in a browser you need a http server. Here is a tiny http server for windows:  https://github.com/faustinoaq/sswws
+* You also need koboldcpp, ready to generate text with an LLM model loaded.  https://github.com/lostruins/koboldcpp
 
 ## User interface
 ![UI](Source/UIShowcase.webp)
