@@ -1,3 +1,6 @@
+# Open Characters for Koboldcpp
+![Co-authored with Claude](https://img.shields.io/badge/Co--authored%20with-Claude-D97757?logo=anthropic&logoColor=white)
+
 ## Notes
 I dont like silly tavern or koboldAI lite. Silly tavern is like trying to drive a car with wires instead of a steering wheel, and koboldAI lite is like banging rocks together. I was messing about, trying to make open characters better, in some ways I have succeeded, in others, not so much. This is a WIP, but go ahead and mess with it if you want.
 
